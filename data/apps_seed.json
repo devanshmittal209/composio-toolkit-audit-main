@@ -1,0 +1,602 @@
+[
+  {
+    "id": 1,
+    "cat": "CRM & Sales",
+    "app": "Salesforce",
+    "desc": "Enterprise CRM/sales platform"
+  },
+  {
+    "id": 2,
+    "cat": "CRM & Sales",
+    "app": "HubSpot",
+    "desc": "CRM + marketing/sales hub"
+  },
+  {
+    "id": 3,
+    "cat": "CRM & Sales",
+    "app": "Pipedrive",
+    "desc": "Sales pipeline CRM"
+  },
+  {
+    "id": 4,
+    "cat": "CRM & Sales",
+    "app": "Attio",
+    "desc": "Modern flexible CRM"
+  },
+  {
+    "id": 5,
+    "cat": "CRM & Sales",
+    "app": "Twenty",
+    "desc": "Open-source CRM"
+  },
+  {
+    "id": 6,
+    "cat": "CRM & Sales",
+    "app": "Podio",
+    "desc": "Work/CRM management (Citrix)"
+  },
+  {
+    "id": 7,
+    "cat": "CRM & Sales",
+    "app": "Zoho CRM",
+    "desc": "CRM within Zoho suite"
+  },
+  {
+    "id": 8,
+    "cat": "CRM & Sales",
+    "app": "Close",
+    "desc": "Inside-sales CRM"
+  },
+  {
+    "id": 9,
+    "cat": "CRM & Sales",
+    "app": "Copper",
+    "desc": "CRM for Google Workspace"
+  },
+  {
+    "id": 10,
+    "cat": "CRM & Sales",
+    "app": "DealCloud",
+    "desc": "CRM for capital markets/PE"
+  },
+  {
+    "id": 11,
+    "cat": "Support & Helpdesk",
+    "app": "Zendesk",
+    "desc": "Support ticketing platform"
+  },
+  {
+    "id": 12,
+    "cat": "Support & Helpdesk",
+    "app": "Intercom",
+    "desc": "Customer messaging/support"
+  },
+  {
+    "id": 13,
+    "cat": "Support & Helpdesk",
+    "app": "Freshdesk",
+    "desc": "Helpdesk software"
+  },
+  {
+    "id": 14,
+    "cat": "Support & Helpdesk",
+    "app": "Front",
+    "desc": "Shared inbox/support"
+  },
+  {
+    "id": 15,
+    "cat": "Support & Helpdesk",
+    "app": "Pylon",
+    "desc": "B2B customer support platform"
+  },
+  {
+    "id": 16,
+    "cat": "Support & Helpdesk",
+    "app": "LiveAgent",
+    "desc": "Helpdesk/live chat"
+  },
+  {
+    "id": 17,
+    "cat": "Support & Helpdesk",
+    "app": "Plain",
+    "desc": "B2B support tool for dev-facing teams"
+  },
+  {
+    "id": 18,
+    "cat": "Support & Helpdesk",
+    "app": "Help Scout",
+    "desc": "Helpdesk/shared inbox"
+  },
+  {
+    "id": 19,
+    "cat": "Support & Helpdesk",
+    "app": "Gorgias",
+    "desc": "Ecommerce helpdesk"
+  },
+  {
+    "id": 20,
+    "cat": "Support & Helpdesk",
+    "app": "Gladly",
+    "desc": "Enterprise CX platform"
+  },
+  {
+    "id": 21,
+    "cat": "Communications",
+    "app": "Slack",
+    "desc": "Team messaging"
+  },
+  {
+    "id": 22,
+    "cat": "Communications",
+    "app": "Twilio",
+    "desc": "Programmable comms (SMS/voice)"
+  },
+  {
+    "id": 23,
+    "cat": "Communications",
+    "app": "Zoho Cliq",
+    "desc": "Team chat within Zoho"
+  },
+  {
+    "id": 24,
+    "cat": "Communications",
+    "app": "Lark (Larksuite)",
+    "desc": "All-in-one collab suite"
+  },
+  {
+    "id": 25,
+    "cat": "Communications",
+    "app": "Pumble",
+    "desc": "Team chat app"
+  },
+  {
+    "id": 26,
+    "cat": "Communications",
+    "app": "Discord",
+    "desc": "Chat/community platform"
+  },
+  {
+    "id": 27,
+    "cat": "Communications",
+    "app": "Telegram",
+    "desc": "Messaging app"
+  },
+  {
+    "id": 28,
+    "cat": "Communications",
+    "app": "WhatsApp Business",
+    "desc": "Business messaging on WhatsApp"
+  },
+  {
+    "id": 29,
+    "cat": "Communications",
+    "app": "Aircall",
+    "desc": "Cloud phone system"
+  },
+  {
+    "id": 30,
+    "cat": "Communications",
+    "app": "Vonage",
+    "desc": "Comms APIs (SMS/voice/video)"
+  },
+  {
+    "id": 31,
+    "cat": "Marketing/Ads",
+    "app": "Google Ads",
+    "desc": "Ad platform API"
+  },
+  {
+    "id": 32,
+    "cat": "Marketing/Ads",
+    "app": "Meta Ads",
+    "desc": "Facebook/Instagram ad platform"
+  },
+  {
+    "id": 33,
+    "cat": "Marketing/Ads",
+    "app": "LinkedIn Ads",
+    "desc": "LinkedIn ad platform"
+  },
+  {
+    "id": 34,
+    "cat": "Marketing/Ads",
+    "app": "GoHighLevel",
+    "desc": "Marketing/CRM automation platform"
+  },
+  {
+    "id": 35,
+    "cat": "Marketing/Ads",
+    "app": "Mailchimp",
+    "desc": "Email marketing"
+  },
+  {
+    "id": 36,
+    "cat": "Marketing/Ads",
+    "app": "Klaviyo",
+    "desc": "Email/SMS marketing for ecommerce"
+  },
+  {
+    "id": 37,
+    "cat": "Marketing/Ads",
+    "app": "systeme.io",
+    "desc": "Funnel/marketing builder"
+  },
+  {
+    "id": 38,
+    "cat": "Marketing/Ads",
+    "app": "Pinterest",
+    "desc": "Social/ads platform"
+  },
+  {
+    "id": 39,
+    "cat": "Marketing/Ads",
+    "app": "Threads (Meta)",
+    "desc": "Meta's text social app"
+  },
+  {
+    "id": 40,
+    "cat": "Marketing/Ads",
+    "app": "SendGrid",
+    "desc": "Transactional/marketing email"
+  },
+  {
+    "id": 41,
+    "cat": "Ecommerce",
+    "app": "Shopify",
+    "desc": "Ecommerce platform"
+  },
+  {
+    "id": 42,
+    "cat": "Ecommerce",
+    "app": "WooCommerce",
+    "desc": "WordPress ecommerce plugin"
+  },
+  {
+    "id": 43,
+    "cat": "Ecommerce",
+    "app": "BigCommerce",
+    "desc": "Ecommerce platform"
+  },
+  {
+    "id": 44,
+    "cat": "Ecommerce",
+    "app": "Salesforce Commerce Cloud",
+    "desc": "Enterprise ecommerce platform"
+  },
+  {
+    "id": 45,
+    "cat": "Ecommerce",
+    "app": "Magento (Adobe Commerce)",
+    "desc": "Ecommerce platform"
+  },
+  {
+    "id": 46,
+    "cat": "Ecommerce",
+    "app": "Squarespace",
+    "desc": "Website/ecommerce builder"
+  },
+  {
+    "id": 47,
+    "cat": "Ecommerce",
+    "app": "Ecwid",
+    "desc": "Embeddable ecommerce widget"
+  },
+  {
+    "id": 48,
+    "cat": "Ecommerce",
+    "app": "Gumroad",
+    "desc": "Creator commerce platform"
+  },
+  {
+    "id": 49,
+    "cat": "Ecommerce",
+    "app": "Amazon Selling Partner",
+    "desc": "Amazon marketplace seller API"
+  },
+  {
+    "id": 50,
+    "cat": "Ecommerce",
+    "app": "fanbasis",
+    "desc": "Creator payment/BNPL orchestration"
+  },
+  {
+    "id": 51,
+    "cat": "Data/SEO/Scraping",
+    "app": "DataForSEO",
+    "desc": "SEO data API"
+  },
+  {
+    "id": 52,
+    "cat": "Data/SEO/Scraping",
+    "app": "SE Ranking",
+    "desc": "SEO toolset"
+  },
+  {
+    "id": 53,
+    "cat": "Data/SEO/Scraping",
+    "app": "Ahrefs",
+    "desc": "SEO data platform"
+  },
+  {
+    "id": 54,
+    "cat": "Data/SEO/Scraping",
+    "app": "MrScraper",
+    "desc": "No-code web scraping tool"
+  },
+  {
+    "id": 55,
+    "cat": "Data/SEO/Scraping",
+    "app": "Apify",
+    "desc": "Web scraping/automation platform"
+  },
+  {
+    "id": 56,
+    "cat": "Data/SEO/Scraping",
+    "app": "Firecrawl",
+    "desc": "LLM-ready web scraping API"
+  },
+  {
+    "id": 57,
+    "cat": "Data/SEO/Scraping",
+    "app": "Bright Data",
+    "desc": "Proxy/scraping infrastructure"
+  },
+  {
+    "id": 58,
+    "cat": "Data/SEO/Scraping",
+    "app": "Sherlock",
+    "desc": "OSINT username-search CLI tool"
+  },
+  {
+    "id": 59,
+    "cat": "Data/SEO/Scraping",
+    "app": "Waterfall.io",
+    "desc": "B2B contact/company data enrichment"
+  },
+  {
+    "id": 60,
+    "cat": "Data/SEO/Scraping",
+    "app": "Clay",
+    "desc": "Data enrichment/GTM automation"
+  },
+  {
+    "id": 61,
+    "cat": "Dev/Infra",
+    "app": "GitHub",
+    "desc": "Code hosting/collaboration"
+  },
+  {
+    "id": 62,
+    "cat": "Dev/Infra",
+    "app": "Vercel",
+    "desc": "Frontend hosting/deployment"
+  },
+  {
+    "id": 63,
+    "cat": "Dev/Infra",
+    "app": "Netlify",
+    "desc": "Web hosting/deployment"
+  },
+  {
+    "id": 64,
+    "cat": "Dev/Infra",
+    "app": "Cloudflare",
+    "desc": "CDN/edge/security platform"
+  },
+  {
+    "id": 65,
+    "cat": "Dev/Infra",
+    "app": "Supabase",
+    "desc": "Backend-as-a-service (Postgres)"
+  },
+  {
+    "id": 66,
+    "cat": "Dev/Infra",
+    "app": "Neo4j",
+    "desc": "Graph database"
+  },
+  {
+    "id": 67,
+    "cat": "Dev/Infra",
+    "app": "Snowflake",
+    "desc": "Cloud data warehouse"
+  },
+  {
+    "id": 68,
+    "cat": "Dev/Infra",
+    "app": "MongoDB Atlas",
+    "desc": "Managed MongoDB"
+  },
+  {
+    "id": 69,
+    "cat": "Dev/Infra",
+    "app": "Datadog",
+    "desc": "Observability/monitoring"
+  },
+  {
+    "id": 70,
+    "cat": "Dev/Infra",
+    "app": "Sentry",
+    "desc": "Error tracking/monitoring"
+  },
+  {
+    "id": 71,
+    "cat": "Productivity/PM",
+    "app": "Notion",
+    "desc": "Docs/wiki/PM tool"
+  },
+  {
+    "id": 72,
+    "cat": "Productivity/PM",
+    "app": "Airtable",
+    "desc": "Spreadsheet-database hybrid"
+  },
+  {
+    "id": 73,
+    "cat": "Productivity/PM",
+    "app": "Linear",
+    "desc": "Issue tracking for dev teams"
+  },
+  {
+    "id": 74,
+    "cat": "Productivity/PM",
+    "app": "Jira",
+    "desc": "Issue/project tracking (Atlassian)"
+  },
+  {
+    "id": 75,
+    "cat": "Productivity/PM",
+    "app": "Asana",
+    "desc": "Project/task management"
+  },
+  {
+    "id": 76,
+    "cat": "Productivity/PM",
+    "app": "Monday.com",
+    "desc": "Work OS/PM platform"
+  },
+  {
+    "id": 77,
+    "cat": "Productivity/PM",
+    "app": "ClickUp",
+    "desc": "Project management platform"
+  },
+  {
+    "id": 78,
+    "cat": "Productivity/PM",
+    "app": "Coda",
+    "desc": "Docs+spreadsheet+app hybrid"
+  },
+  {
+    "id": 79,
+    "cat": "Productivity/PM",
+    "app": "Smartsheet",
+    "desc": "Spreadsheet-based PM tool"
+  },
+  {
+    "id": 80,
+    "cat": "Productivity/PM",
+    "app": "Harvest",
+    "desc": "Time tracking/invoicing"
+  },
+  {
+    "id": 81,
+    "cat": "Finance/Fintech",
+    "app": "Stripe",
+    "desc": "Payments infrastructure"
+  },
+  {
+    "id": 82,
+    "cat": "Finance/Fintech",
+    "app": "Plaid",
+    "desc": "Bank account connectivity"
+  },
+  {
+    "id": 83,
+    "cat": "Finance/Fintech",
+    "app": "Binance",
+    "desc": "Crypto exchange"
+  },
+  {
+    "id": 84,
+    "cat": "Finance/Fintech",
+    "app": "Paygent Connect",
+    "desc": "NMI-powered payment gateway reseller"
+  },
+  {
+    "id": 85,
+    "cat": "Finance/Fintech",
+    "app": "iPayX",
+    "desc": "FX forensic-audit tool for B2B payments"
+  },
+  {
+    "id": 86,
+    "cat": "Finance/Fintech",
+    "app": "QuickBooks",
+    "desc": "Accounting software (Intuit)"
+  },
+  {
+    "id": 87,
+    "cat": "Finance/Fintech",
+    "app": "Xero",
+    "desc": "Accounting software"
+  },
+  {
+    "id": 88,
+    "cat": "Finance/Fintech",
+    "app": "Brex",
+    "desc": "Corporate card/spend management"
+  },
+  {
+    "id": 89,
+    "cat": "Finance/Fintech",
+    "app": "Ramp",
+    "desc": "Corporate card/spend management"
+  },
+  {
+    "id": 90,
+    "cat": "Finance/Fintech",
+    "app": "PitchBook",
+    "desc": "Private market research data"
+  },
+  {
+    "id": 91,
+    "cat": "AI/Research/Media",
+    "app": "NotebookLM",
+    "desc": "Google AI research/notebook tool"
+  },
+  {
+    "id": 92,
+    "cat": "AI/Research/Media",
+    "app": "Otter.ai",
+    "desc": "AI meeting notes/transcription"
+  },
+  {
+    "id": 93,
+    "cat": "AI/Research/Media",
+    "app": "Fathom",
+    "desc": "AI meeting recorder/notes"
+  },
+  {
+    "id": 94,
+    "cat": "AI/Research/Media",
+    "app": "Consensus",
+    "desc": "AI research paper search engine"
+  },
+  {
+    "id": 95,
+    "cat": "AI/Research/Media",
+    "app": "Reducto",
+    "desc": "Document parsing/extraction API"
+  },
+  {
+    "id": 96,
+    "cat": "AI/Research/Media",
+    "app": "Devin",
+    "desc": "AI software engineer agent (Cognition)"
+  },
+  {
+    "id": 97,
+    "cat": "AI/Research/Media",
+    "app": "higgsfield",
+    "desc": "AI video/content generation suite"
+  },
+  {
+    "id": 98,
+    "cat": "AI/Research/Media",
+    "app": "Mermaid CLI",
+    "desc": "Diagram-as-code renderer (open source)"
+  },
+  {
+    "id": 99,
+    "cat": "AI/Research/Media",
+    "app": "YouTube Transcript (transcriptapi.com)",
+    "desc": "3rd-party YouTube transcript extraction API"
+  },
+  {
+    "id": 100,
+    "cat": "AI/Research/Media",
+    "app": "Grain",
+    "desc": "AI meeting recording/notes"
+  }
+]
